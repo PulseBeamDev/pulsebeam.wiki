@@ -1,0 +1,1 @@
+`cargo release -p <package> --execute <major, minor, patch, release, rc, beta, alpha>`
